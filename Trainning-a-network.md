@@ -4,6 +4,7 @@
 
 2. Run it:
 > java -jar jfan-console.jar -t /home/filipe.lenfers/xor.txt -s /home/filipe.lenfers/xor.txt -l /home/xor.txt -o /home/filipe.lenfers
+
 The results will be in /home/filipe.lenfers folder.
 
 3.The parameters are:

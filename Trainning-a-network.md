@@ -1,6 +1,6 @@
 # Trainning a Network
 
-1. Download the jfan-console.jar form here.
+1. Download the jfan-console.jar from [here](http://sourceforge.net/projects/jfan2/files/jfan-console.jar/download).
 
 2. Run it:
 > java -jar jfan-console.jar -t /home/filipe.lenfers/xor.txt -s /home/filipe.lenfers/xor.txt -l /home/xor.txt -o /home/filipe.lenfers

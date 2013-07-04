@@ -1,1 +1,2 @@
-Welcome to the jfan wiki!
+## Topics:
+* Training
